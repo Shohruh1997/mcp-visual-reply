@@ -1,0 +1,58 @@
+{
+  "name": "mcp-visual-reply",
+  "version": "0.1.0",
+  "description": "Visual decision cards, interactive architecture flows, and side-by-side comparisons for AI coding agents (MCP App + CLI Web Fallback + Agent Skill).",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Ecomdev",
+    "url": "https://ecomdev.uz"
+  },
+  "homepage": "https://github.com/ecomdev-uz/mcp-visual-reply",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ecomdev-uz/mcp-visual-reply.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-app",
+    "mcp-server",
+    "agent-skill",
+    "generative-ui",
+    "visual-choices",
+    "claude-code",
+    "codex",
+    "cursor",
+    "antigravity"
+  ],
+  "bin": {
+    "mcp-visual-reply": "./bin/mcp-visual-reply.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/server.mjs",
+    "src/cliFallback.mjs",
+    "dist/app.html",
+    "skills/",
+    "rules/",
+    "assets/",
+    "plugin.json",
+    "mcp_config.json",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build-ui.mjs",
+    "test": "node --test test/*.test.mjs",
+    "start": "node bin/mcp-visual-reply.mjs"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.0",
+    "esbuild": "^0.25.0"
+  }
+}

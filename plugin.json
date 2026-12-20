@@ -1,0 +1,21 @@
+{
+  "name": "visual-reply",
+  "displayName": "Visual Reply",
+  "version": "0.1.0",
+  "description": "Interactive visual A/B/C decision cards, step-by-step architecture flows, and side-by-side comparisons instead of walls of text.",
+  "author": {
+    "name": "Ecomdev",
+    "url": "https://ecomdev.uz"
+  },
+  "homepage": "https://github.com/ecomdev-uz/mcp-visual-reply",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ecomdev-uz/mcp-visual-reply.git"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Compare 3 database caching strategies visually with ask_choice",
+    "Explain how our webhook authentication pipeline works step by step with explain_flow",
+    "Show a visual before/after trade-off comparison with compare_diff"
+  ]
+}

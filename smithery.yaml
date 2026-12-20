@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      cliWebFallback:
+        type: boolean
+        default: true
+        description: Open a lightweight 127.0.0.1 decision window when the MCP host does not support inline MCP Apps (ui://).
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/mcp-visual-reply.mjs'],
+      env: config.cliWebFallback === false ? { VISUAL_REPLY_NO_BROWSER: '1' } : {}
+    })

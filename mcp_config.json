@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "visual-reply": {
+      "command": "node",
+      "args": [
+        "--no-warnings",
+        "${PLUGIN_ROOT}/bin/mcp-visual-reply.mjs"
+      ]
+    }
+  }
+}
