@@ -1,6 +1,7 @@
 {
   "name": "mcp-visual-reply",
   "version": "0.1.0",
+  "mcpName": "io.github.Shohruh1997/mcp-visual-reply",
   "description": "Visual decision cards, interactive architecture flows, and side-by-side comparisons for AI coding agents (MCP App + CLI Web Fallback + Agent Skill).",
   "type": "module",
   "license": "MIT",
