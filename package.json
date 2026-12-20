@@ -12,7 +12,7 @@
   "homepage": "https://github.com/Shohruh1997/mcp-visual-reply",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Shohruh1997/mcp-visual-reply.git"
+    "url": "git+https://github.com/Shohruh1997/mcp-visual-reply.git"
   },
   "keywords": [
     "mcp",
@@ -27,7 +27,7 @@
     "antigravity"
   ],
   "bin": {
-    "mcp-visual-reply": "./bin/mcp-visual-reply.mjs"
+    "mcp-visual-reply": "bin/mcp-visual-reply.mjs"
   },
   "files": [
     "bin/",
