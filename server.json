@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
-  "name": "io.github.ecomdev-uz/mcp-visual-reply",
+  "name": "io.github.Shohruh1997/mcp-visual-reply",
   "description": "Interactive visual A/B/C choices, step-by-step architecture flows, and side-by-side diffs for AI agents (MCP App + CLI fallback).",
   "repository": {
-    "url": "https://github.com/ecomdev-uz/mcp-visual-reply",
+    "url": "https://github.com/Shohruh1997/mcp-visual-reply",
     "source": "github"
   },
   "version": "0.1.0",

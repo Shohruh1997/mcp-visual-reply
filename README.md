@@ -1,22 +1,25 @@
 # mcp-visual-reply
 
-**Stop reading 50-line walls of AI text.**  
-`mcp-visual-reply` gives AI coding agents (`Antigravity`, `Claude Desktop`, `Claude Code`, `Codex`, `Cursor`, `VS Code`) interactive visual cards for **A/B/C decisions**, **step-by-step architecture flows**, and **side-by-side trade-off comparisons** — with 1-click replies back to the agent.
+[![CI](https://github.com/Shohruh1997/mcp-visual-reply/actions/workflows/ci.yml/badge.svg)](https://github.com/Shohruh1997/mcp-visual-reply/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-sky.svg)](LICENSE)
 
-Built on the official **MCP Apps (`@modelcontextprotocol/ext-apps` / SEP-1865)** standard + **Agent Skills (`SKILL.md`)**, with zero runtime npm dependencies and a built-in `127.0.0.1` browser fallback for pure CLI agents.
+**Stop reading 50-line walls of AI text.**  
+`mcp-visual-reply` gives AI coding agents (`Antigravity`, `Claude Desktop`, `Claude Code`, `Codex`, `Cursor`, `VS Code`) interactive visual cards for **A/B/C decisions**, **step-by-step architecture flows**, and **side-by-side trade-off comparisons** — with **1-click replies** straight back to the agent.
+
+Built on the official **MCP Apps (`@modelcontextprotocol/ext-apps` / SEP-1865)** standard + **Agent Skills (`SKILL.md`)**, with **zero runtime npm dependencies** and an automatic `127.0.0.1` browser fallback for pure CLI agents.
 
 ---
 
 ## Features (3 Visual Modes)
 
 1. **`ask_choice` — Interactive A/B/C Decision Cards**
-   - Switch between options (`A`, `B`, `C` or keys `1`–`4`), inspect concrete code/flow previews, pros, cons, and risks, add an optional note, and send your pick to the agent in **1 click**.
+   - Switch between options (`A`, `B`, `C` or keyboard `1`–`4`), inspect concrete code/flow previews, pros, cons, and risks, add an optional note, and send your pick to the agent in **1 click**.
 2. **`explain_flow` — Step-by-Step Architecture Explorer**
    - Click through pipeline stages (`Step 1 → Step 2 → Step 3` or `← / →` keys) to inspect `Input`, `Action`, `Output`, and payload snippets without drowning in prose.
 3. **`compare_diff` — Side-by-Side Visual Trade-offs**
    - Compare `Current vs Proposed` or `Option A vs Option B` side by side on desktop (stacked cleanly on `360px` mobile viewports).
 
-## How It Works Across All Platforms
+## Cross-Platform Support
 
 | Host / Agent | Rendering Mode | 1-Click Reply Back to Agent |
 |---|---|---|
@@ -30,33 +33,34 @@ Built on the official **MCP Apps (`@modelcontextprotocol/ext-apps` / SEP-1865)**
 
 ### 1. MCP Server (`npx` — Claude Code, Codex, Cursor, Claude Desktop)
 
+Run directly from GitHub via `npx` (zero runtime dependencies, prebuilt UI bundle included):
+
 ```json
 {
   "mcpServers": {
     "visual-reply": {
       "command": "npx",
-      "args": ["-y", "mcp-visual-reply"]
+      "args": ["-y", "github:Shohruh1997/mcp-visual-reply"]
     }
   }
 }
 ```
 
-Or via Claude Code CLI:
+Or add in one command with **Claude Code CLI**:
 ```bash
-claude mcp add visual-reply -- npx -y mcp-visual-reply
+claude mcp add --scope user visual-reply -- npx -y github:Shohruh1997/mcp-visual-reply
 ```
 
 ### 2. Antigravity Plugin (Full Bundle: MCP App + Skill + Rule)
 
-Clone or copy into your global plugins folder:
 ```bash
-git clone https://github.com/ecomdev-uz/mcp-visual-reply.git ~/.gemini/config/plugins/visual-reply
+git clone https://github.com/Shohruh1997/mcp-visual-reply.git ~/.gemini/config/plugins/visual-reply
 ```
 
 ### 3. Global Agent Skill (`skills.sh`)
 
 ```bash
-npx skills add ecomdev-uz/mcp-visual-reply
+npx skills add Shohruh1997/mcp-visual-reply
 ```
 
 ---
