@@ -33,14 +33,12 @@ Built on the official **MCP Apps (`@modelcontextprotocol/ext-apps` / SEP-1865)**
 
 ### 1. MCP Server (`npx` — Claude Code, Codex, Cursor, Claude Desktop)
 
-Run directly from GitHub via `npx` (zero runtime dependencies, prebuilt UI bundle included):
-
 ```json
 {
   "mcpServers": {
     "visual-reply": {
       "command": "npx",
-      "args": ["-y", "github:Shohruh1997/mcp-visual-reply"]
+      "args": ["-y", "mcp-visual-reply"]
     }
   }
 }
@@ -48,7 +46,7 @@ Run directly from GitHub via `npx` (zero runtime dependencies, prebuilt UI bundl
 
 Or add in one command with **Claude Code CLI**:
 ```bash
-claude mcp add --scope user visual-reply -- npx -y github:Shohruh1997/mcp-visual-reply
+claude mcp add --scope user visual-reply -- npx -y mcp-visual-reply
 ```
 
 ### 2. Antigravity Plugin (Full Bundle: MCP App + Skill + Rule)
